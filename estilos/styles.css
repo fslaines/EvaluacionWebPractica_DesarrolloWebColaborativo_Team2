@@ -22,6 +22,11 @@ header{
 	padding: 5px;
 	position: sticky;
 }
+.marca {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+}
 li a{
 	text-decoration: none;
 	color: #F8FAFC;
@@ -46,3 +51,18 @@ nav a:hover{
 	background-color: #1E40AF;
 }
 
+.contenedorTarjetas {
+	display: grid;
+	grid-template-columns: repeat(3,1fr);
+	gap: 20px;
+}
+.tarjeta{
+	background-color: #1E40AF;
+	color: #E2E8F0;
+	margin-left: 12px;
+	margin-right: 12px;
+	border: 20px solid #1E40AF;
+	border-top: 40px solid #1E40AF;
+	border-bottom: 40px solid #1E40AF;
+	border-radius: 5px 20px;
+}
