@@ -59,15 +59,13 @@
     border-radius: 8px;
 }
 
-#descuentos th,
-#descuentos td {
+#descuentos th,#descuentos td {
     padding: 12px 16px;
     text-align: center;
     border-bottom: 1px solid #CBD5E1;
 }
 
-#descuentos th + th,
-#descuentos td + td {
+#descuentos th + th,#descuentos td + td {
     border-left: 1px solid #CBD5E1;
 }
 
@@ -189,3 +187,88 @@ nav a:focus-visible {
         font-size: 0.8rem;
     }
 }
+
+#como-cotizar p {
+    margin: 10px 0;
+    line-height: 1.5;
+}
+
+#como-cotizar ol {
+    list-style: none;
+    counter-reset: paso;
+    max-width: 640px;
+    margin: 16px 0 20px;
+    padding: 0;
+}
+
+#como-cotizar ol li {
+    position: relative;
+    counter-increment: paso;
+    margin-bottom: 12px;
+    padding: 14px 16px 14px 62px;
+    background-color: #FFFFFF;
+    color: #0F172A;
+    line-height: 1.45;
+    border: 1px solid #CBD5E1;
+    border-left: 5px solid #1E40AF;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+#como-cotizar ol li:hover {
+    transform: translateX(4px);
+    box-shadow: 0 6px 14px rgba(15, 23, 42, 0.15);
+}
+
+#como-cotizar ol li::before {
+    content: counter(paso);
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: #1E40AF;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+#como-cotizar ol li strong {
+    display: inline-block;
+    padding: 1px 8px;
+    border-radius: 6px;
+    background-color: #DBEAFE;
+    color: #1E3A8A;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #como-cotizar ol li {
+        transition: none;
+    }
+
+    #como-cotizar ol li:hover {
+        transform: none;
+    }
+}
+
+@media (max-width: 480px) {
+    #como-cotizar ol li {
+        padding: 12px 12px 12px 54px;
+        font-size: 0.95rem;
+    }
+
+    #como-cotizar ol li::before {
+        left: 10px;
+        width: 30px;
+        height: 30px;
+        font-size: 0.9rem;
+    }
+}
+
