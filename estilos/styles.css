@@ -66,3 +66,17 @@ nav a:hover{
 	border-bottom: 40px solid #1E40AF;
 	border-radius: 5px 20px;
 }
+
+footer{
+	background-color: #0F172A;
+	color: white;
+	padding: 20px 40px;
+	margin-top:auto;
+}
+
+#catalogo{
+	padding: 20px 10px;
+}
+#catalogo h2{
+	padding: 10px;
+}
