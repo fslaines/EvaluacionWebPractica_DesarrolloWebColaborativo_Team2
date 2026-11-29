@@ -1,0 +1,35 @@
+.tarjeta {
+    box-shadow: 0 4px 10px rgba(15, 23, 42, 0.12);
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease,
+                background-color 0.25s ease,
+                border-color 0.25s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-6px);
+    background-color: #1D4ED8;
+    border-color: #1D4ED8;
+    box-shadow: 0 10px 20px rgba(15, 23, 42, 0.22);
+}
+
+.tarjeta h3 {
+    margin: 12px 0 8px;
+}
+
+.numero-opcion {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    background-color: #DBEAFE;
+    color: #1E3A8A;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.precio {
+    margin-top: 14px;
+    color: #FFFFFF;
+    font-size: 1.35rem;
+    font-weight: bold;
+}
