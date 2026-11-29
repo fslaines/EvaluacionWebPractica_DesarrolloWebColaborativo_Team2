@@ -1,0 +1,82 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+body{
+	font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+	background-color: #E2E8F0;
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+}
+
+header{
+	z-index: 100;
+	top: 0;
+	background-color: #0F172A;
+	color: white;
+	display: flex;
+	align-items: center;
+	padding: 5px;
+	position: sticky;
+}
+.marca {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+}
+li a{
+	text-decoration: none;
+	color: #F8FAFC;
+	
+}
+nav a{
+	padding: 12px;
+}
+nav ul{
+	display: flex;
+	gap: 5px;
+	text-align: end;
+	list-style: none;
+}
+
+nav{
+	margin-left: auto;
+	margin-right: 15px;
+}
+
+nav a:hover{
+	background-color: #1E40AF;
+}
+
+.contenedorTarjetas {
+	display: grid;
+	grid-template-columns: repeat(3,1fr);
+	gap: 20px;
+}
+.tarjeta{
+	background-color: #1E40AF;
+	color: #E2E8F0;
+	margin-left: 12px;
+	margin-right: 12px;
+	border: 20px solid #1E40AF;
+	border-top: 40px solid #1E40AF;
+	border-bottom: 40px solid #1E40AF;
+	border-radius: 5px 20px;
+}
+
+footer{
+	background-color: #0F172A;
+	color: white;
+	padding: 20px 40px;
+	margin-top:auto;
+}
+
+#catalogo{
+	padding: 20px 10px;
+}
+#catalogo h2{
+	padding: 10px;
+}
