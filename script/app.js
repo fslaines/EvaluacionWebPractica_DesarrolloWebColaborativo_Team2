@@ -16,8 +16,10 @@ if(!deseaCotizar) {
     alert("Gracias por visitar TecnoShop, " + cliente + ". ¡Vuelve pronto!");
 }
 
+let numeroCotizacion = 0;
 
 while(deseaCotizar) {
+	numeroCotizacion ++;
 	let menuTexto = "Selecciona el número del producto que deseas cotizar:\n";
 	for(let i=0; i < productos.length; i++){
 		menuTexto += (i + 1) + ". " + productos[i] + "- $" + precios[i].toFixed(2) + "/n";
@@ -37,11 +39,46 @@ while(deseaCotizar) {
 		cantidad = Number(prompt("Cantidad inválida. Ingresa un número entero mayor a 0 para " + productoElegido + ":"));
 	}
 	
-	console.log("Selección validada -> Producto: " + productoElegido + " | Cantidad: " + cantidad);
+	let subtotal = precioUnitario * cantidad;
+	let porcentajeDescuento = 0;
+	
+	if (cantidad >= 6) {
+        porcentajeDescuento = 15;
+    } else if (cantidad >= 3) {
+        porcentajeDescuento = 10;
+    } else {
+        porcentajeDescuento = 0;
+    }
+	
+	let montoDescuento = subtotal * (porcentajeDescuento / 100);
+	let totalPagar = subtotal - montoDescuento;
+	
+	let resumen = "=== RESUMEN DE COTIZACIÓN #" + numeroCotizacion + " ===\n" +
+                  "Cliente: " + cliente + "\n" +
+                  "Producto: " + productoElegido + "\n" +
+                  "Precio unitario: $" + precioUnitario.toFixed(2) + "\n" +
+                  "Cantidad: " + cantidad + " unidad(es)\n" +
+                  "Subtotal: $" + subtotal.toFixed(2) + "\n" +
+                  "Descuento (" + porcentajeDescuento + "%): -$" + montoDescuento.toFixed(2) + "\n" +
+                  "TOTAL A PAGAR: $" + totalPagar.toFixed(2);
+	alert(resumen);
+	
+	console.log("-----------------------------------------");
+    console.log("COTIZACIÓN #" + numeroCotizacion + " - TECNOSHOP");
+    console.log("Cliente: " + cliente);
+    console.log("Ítem seleccionado: " + productoElegido);
+    console.log("Precio unitario: $" + precioUnitario.toFixed(2));
+    console.log("Cantidad: " + cantidad);
+    console.log("Subtotal: $" + subtotal.toFixed(2));
+    console.log("Descuento aplicado (" + porcentajeDescuento + "%): $" + montoDescuento.toFixed(2));
+    console.log("Total final: $" + totalPagar.toFixed(2));
+    console.log("-----------------------------------------");
 	
 	deseaCotizar = confirm(cliente + ", ¿deseas realizar otra cotización?");
 	
-	
+	if(!deseaCotizar){
+		alert("¡Gracias por cotizar en TechnoShop, " + cliente + "! Revisa la consola (F12) para ver tu historial detallado.");
+	}
 }
 
 
