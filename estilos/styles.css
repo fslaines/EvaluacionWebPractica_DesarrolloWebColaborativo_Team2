@@ -1,0 +1,48 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+body{
+	font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+	background-color: #E2E8F0;
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+}
+
+header{
+	z-index: 100;
+	top: 0;
+	background-color: #0F172A;
+	color: white;
+	display: flex;
+	align-items: center;
+	padding: 5px;
+	position: sticky;
+}
+li a{
+	text-decoration: none;
+	color: #F8FAFC;
+	
+}
+nav a{
+	padding: 12px;
+}
+nav ul{
+	display: flex;
+	gap: 5px;
+	text-align: end;
+	list-style: none;
+}
+
+nav{
+	margin-left: auto;
+	margin-right: 15px;
+}
+
+nav a:hover{
+	background-color: #1E40AF;
+}
+
