@@ -3,10 +3,11 @@ const precios = [450.00, 280.00, 60.00];
 
 alert("¡Bienvenido a TecnoShop! Simulador interactivo de cotizaciones.");
 
+const regexNombre = /^[a-zA-ZáéíóúÁÉÍÓÚñÑ\s]+$/;
 let cliente = prompt("Por favor, ingresa tu nombre:");
 
-while(!cliente || cliente.trim() === "") {
-    cliente = prompt("El nombre es obligatorio. Por favor, ingresa tu nombre:");
+while(!cliente || cliente.trim() === "" || !regexNombre.test(cliente.trim())) {
+    cliente = prompt("Nombre inválido. Por favor ingresa solo letras (sin numeros ni simbolos):");
 }
 cliente = cliente.trim();
 
@@ -22,7 +23,7 @@ while(deseaCotizar) {
 	numeroCotizacion ++;
 	let menuTexto = "Selecciona el número del producto que deseas cotizar:\n";
 	for(let i=0; i < productos.length; i++){
-		menuTexto += (i + 1) + ". " + productos[i] + "- $" + precios[i].toFixed(2) + "/n";
+		menuTexto += (i + 1) + ". " + productos[i] + "- $" + precios[i].toFixed(2) + "\n";
 	}
 	
 	let opcion = Number(prompt(menuTexto));
