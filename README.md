@@ -43,6 +43,7 @@ TecnoShop muestra un catálogo de productos con sus precios base, una tabla de d
 |---|---|---|
 | Francisco Laines | Líder y Arquitectura HTML | fslaines |
 | Gerald Astudillo | Diseño Visual y Layout CSS | GeraldAstudilloOrtega |
+| Jorge Fuentes | Diseño Responsive y Componentes CSS | Jor-F |
 
 ## Flujo de trabajo
 
