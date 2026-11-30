@@ -41,6 +41,7 @@ TecnoShop muestra un catálogo de productos con sus precios base, una tabla de d
 
 | Nombre | Rol | Usuario de GitHub |
 |---|---|---|
+| Gerald Astudillo | Diseño Visual y Layout CSS | GeraldAstudilloOrtega |
 
 ## Flujo de trabajo
 
