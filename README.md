@@ -41,7 +41,7 @@ TecnoShop muestra un catálogo de productos con sus precios base, una tabla de d
 
 | Nombre | Rol | Usuario de GitHub |
 |---|---|---|
-
+| Francisco Laines | Líder y Arquitectura HTML | fslaines |
 ## Flujo de trabajo
 
 Cada integrante trabajó en su propia rama `feature/*`, con commits atómicos y un Pull Request revisado y fusionado por un compañero distinto.
